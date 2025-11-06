@@ -1,0 +1,46 @@
+# Ambiente Virtual
+venv/
+env/
+ENV/
+
+# Resultados do Robot Framework
+results/
+*.html
+*.xml
+log.html
+report.html
+output.xml
+selenium-screenshot-*.png
+
+# Screenshots
+screenshots/
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDEs
+.vscode/*.log
+.vscode/.ropeproject
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporários
+*.tmp
+*.temp
+.claude/
+.vscode/
